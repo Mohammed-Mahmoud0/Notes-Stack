@@ -4,11 +4,11 @@ import {
   Routes,
   Navigate,
 } from "react-router-dom";
-import Home from "./pages/Home";
-import Login from "./pages/Login";
-import Register from "./pages/Register";
-import NotFound from "./pages/NotFound";
-import ProtectedRoute from "./components/ProtectedRoute";
+import Home from "./features/notes/Home";
+import Login from "./features/auth/Login";
+import Register from "./features/auth/Register";
+import NotFound from "./features/NotFound";
+import ProtectedRoute from "./features/auth/ProtectedRoute";
 
 function Logout() {
   localStorage.clear();
